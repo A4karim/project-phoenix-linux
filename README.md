@@ -25,3 +25,8 @@ Project Phoenix gibt älteren Computern mit Linux ein zweites Leben. Kostenlose,
 
 ## Status
 Early documentation draft. Not yet a validated installation guide. License to be selected before public release.
+
+## Read the guides
+- [English — Linux revival guide](guides/revival-en.md)
+- [Deutsch — Linux-Wiederbelebung](guides/revival-de.md)
+- [Case study 001 — MacBook Air](case-studies/macbook-air.md)
